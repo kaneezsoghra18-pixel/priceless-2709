@@ -61,7 +61,7 @@ export default function RoomCheckout({ onContinue, onRestart, onReplay, stage, o
             <span>✓</span>
           </div>
           <div className="receipt-row">
-            <span>my name is Saman</span>
+            <span>my name is saman</span>
             <span>✓</span>
           </div>
           <div className="receipt-row">
@@ -82,7 +82,7 @@ export default function RoomCheckout({ onContinue, onRestart, onReplay, stage, o
             <span>TOTAL</span>
             <span>just you</span>
           </div>
-          <p className="receipt-foot">No money. No returns. I’m staying.</p>
+          <p className="receipt-foot">No money. No returns. I’m staying.We thugging</p>
         </motion.div>
       ) : (
         <>
