@@ -44,8 +44,8 @@ export default function RoomCheckout({ onContinue, onRestart, onReplay, stage, o
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.55 }}
         >
-          <div className="shop-name">FOR FIRDAOUS</div>
-          <p className="receipt-meta">from Salmane · 27.09.2026</p>
+          <div className="shop-name">FOR Farish
+          <p className="receipt-meta">from Saman · 27.09.2026</p>
           <div className="receipt-rule" />
 
           <div className="receipt-row">
@@ -53,15 +53,15 @@ export default function RoomCheckout({ onContinue, onRestart, onReplay, stage, o
             <span>✓</span>
           </div>
           <div className="receipt-row">
-            <span>we met on TikTok</span>
+            <span>we met on Instagram</span>
             <span>✓</span>
           </div>
           <div className="receipt-row">
-            <span>1 + 1 = 3</span>
+            <span>1 + 1 = 11</span>
             <span>✓</span>
           </div>
           <div className="receipt-row">
-            <span>my name is Salmane</span>
+            <span>my name is Saman</span>
             <span>✓</span>
           </div>
           <div className="receipt-row">
@@ -91,12 +91,12 @@ export default function RoomCheckout({ onContinue, onRestart, onReplay, stage, o
             initial={{ y: 24, opacity: 0, rotate: -1 }}
             animate={{ y: 0, opacity: 1, rotate: 0 }}
           >
-            <p>Firdaous,</p>
+            <p>Farish,</p>
             {LETTER_PARAS.map((p) => (
               <p key={p.slice(0, 24)}>{p}</p>
             ))}
-            <p className="sign">Salmane</p>
-            <p className="sign-note">written by salmane not a fucking dumb ai</p>
+            <p className="sign">Saman</p>
+            <p className="sign-note">written by saman not a fucking dumb ai</p>
           </motion.article>
 
           <div style={{ display: 'grid', gap: 10, marginTop: 8 }}>
