@@ -86,7 +86,7 @@ export default function RoomMap({ onComplete }: Props) {
     >
       <p className="kicker">5 / 7</p>
       <h2>We’re far</h2>
-      <p className="lead">Drag your pin closer to me, or tap the button. We can’t fully meet yet — that’s long distance.</p>
+      <p className="lead">Drag my pin closer to you, or tap the button. We can’t fully meet yet — that’s long distance.</p>
 
       <div
         ref={boardRef}
