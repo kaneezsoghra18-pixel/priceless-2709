@@ -1,7 +1,7 @@
 export const LETTER_PARAS = [
-  'i couldnt give u something in person so i made this instead',
-  'still think about how weird it is that we met on tiktok and somehow u just stayed. like i wasnt looking for anything and then it was u. and i didnt wanna lose that',
-  'even with the distance u feel close. the talks the dumb jokes asking where u are for no reason. thats my favorite part of the day honestly. 1+1=3 and im not arguing w that',
-  'ur my priceless girl. not just as a nickname. i mean it. nothing i could buy would feel like u',
-  'happy birthday firdaous. i wish i was there to say it to ur face. until then know this: im glad its u. im still here. im not going anywhere',
+  "IT'S TIMEEEEEEEEEE!!!!!!!",
+  "Someone is a year older today. What a wonderful year you have had. I am so happy that i got to witness it all. I remember you being stressed to get into uni to you graduating out of the uni and getting placed for lesser and then higher amounts. I am happy to see you living well and earning well and doing things to make your inner child happy, as you call it. So idk what to wish for, for your birthday. All same things that I have always wished for you, hope you have a wonderful year ahead, a healthy-wealthy life ahead, successful career ahead and a happy family ahead.",
+  "Thankyou for always being there for me and for entertaining my shenanigans; Through those little moments, big moments small fights and big fights, I am happy to see you grow into the man you have become, I have said it before and I must reiterate that I am only glad and giddy that you exist the way you do. I am grateful to have you as my best friend forever for real, you were so amazing throughout this year in everything you did. Super proud of you and cannot wait to see you continue the streak.",
+  "I hope beautiful things continue happening to you and i hope you realise how its all you have worked so hard for, sacrificed so much for. You deserve everything and more than that too. I hope you keep winning and even if we part our ways, just always know that I'll be supporting you and cheering for your little and big wins, from the corner of my little room. I really love you and your presence in my life. Have a lovely day and live it up!!!!",
+  "Happy Birthday farish 🎈💭 🍰🎂",
 ];
