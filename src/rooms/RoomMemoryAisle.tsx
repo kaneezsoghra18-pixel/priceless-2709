@@ -9,7 +9,7 @@ interface Props {
 
 const PRODUCTS = [
   { id: 'mall', label: 'We met at the mall', joke: 'Nope.' },
-  { id: 'tiktok', label: 'We met on TikTok', joke: '', correct: true },
+  { id: 'tiktok', label: 'We met on instagram', joke: '', correct: true },
   { id: 'school', label: 'We met at school', joke: 'Wrong.' },
 ];
 
@@ -46,7 +46,7 @@ export default function RoomAisle({ onComplete }: Props) {
       setReact('Yes. That’s how it started.');
       setBad(false);
       burst();
-      playClip(CLIP.tiktok);
+      playClip(CLIP.instagran);
       resetDrag();
       window.setTimeout(onComplete, 1800);
       return;
