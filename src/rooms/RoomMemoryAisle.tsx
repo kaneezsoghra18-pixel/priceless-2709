@@ -9,7 +9,7 @@ interface Props {
 
 const PRODUCTS = [
   { id: 'mall', label: 'We met at the mall', joke: 'Nope.' },
-  { id: 'tiktok', label: 'We met on instagram', joke: '', correct: true },
+  { id: 'instagram', label: 'We met on instagram', joke: '', correct: true },
   { id: 'school', label: 'We met at school', joke: 'Wrong.' },
 ];
 
@@ -122,7 +122,7 @@ export default function RoomAisle({ onComplete }: Props) {
               onPointerCancel={resetDrag}
               disabled={!!inBasket}
               style={{
-                opacity: inBasket && p.id !== 'tiktok' ? 0.35 : 1,
+                opacity: inBasket && p.id !== 'instagram' ? 0.35 : 1,
                 transform: dragging
                   ? `translate(${offset.x}px, ${offset.y}px) scale(1.05) rotate(${offset.x * 0.04}deg)`
                   : undefined,
