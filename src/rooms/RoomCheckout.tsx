@@ -44,7 +44,7 @@ export default function RoomCheckout({ onContinue, onRestart, onReplay, stage, o
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.55 }}
         >
-          <div className="shop-name">FOR Farish
+          <div className="shop-name">FOR Farish</div>
           <p className="receipt-meta">from Saman · 27.09.2026</p>
           <div className="receipt-rule" />
 
