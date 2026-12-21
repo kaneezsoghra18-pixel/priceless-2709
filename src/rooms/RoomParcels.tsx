@@ -114,7 +114,7 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
               <p>Where did we first meet?</p>
               <div className="choice-row">
                 <button type="button" onClick={() => openMiss('mall')}>The mall</button>
-                <button type="button" onClick={() => openMiss('tiktok')}>instagram</button>
+                <button type="button" onClick={() => openMiss('instagram')}>instagram</button>
                 <button type="button" onClick={() => openMiss('bus')}>The bus</button>
               </div>
             </>
