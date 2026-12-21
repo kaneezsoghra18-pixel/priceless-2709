@@ -129,7 +129,7 @@ export default function RoomWindow({ onComplete, showResume, onResume }: Props) 
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -16 }}
     >
-      <p className="kicker">27 · 09 · 2026</p>
+      <p className="kicker">22 · 12 · 2026</p>
       <h1>Happy birthday<br /><span style={{ color: 'var(--rose)' }}>Farish</span></h1>
       <p className="lead">I stole/made you something. Blow the candles to open it.</p>
 
