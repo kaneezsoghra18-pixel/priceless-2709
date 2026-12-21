@@ -23,7 +23,7 @@ export default function RoomCheckout({ onContinue, onRestart, onReplay, stage, o
     const t = window.setTimeout(() => {
       onStageChange('letter');
       burst(true);
-    }, 4200);
+    }, 10000);
     return () => clearTimeout(t);
   }, [stage, onStageChange]);
 
