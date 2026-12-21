@@ -34,13 +34,13 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
 
   const openMiss = (choice: string) => {
     if (opened.miss) return;
-    if (choice === 'tiktok') {
+    if (choice === 'instagram') {
       setErr('');
       burst();
       playClip(CLIP.missme);
       markOpen('miss');
     } else {
-      setErr('Nope. Think about how we met.');
+      setErr('Nope. Think about how we met. How many girlfriends do you have?');
     }
   };
 
@@ -84,13 +84,13 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
     if (opened.bday) return;
     const v = normalize(bdayVal);
     const compact = compactText(bdayVal);
-    if (compact === '27' || v === '27' || v.includes('twenty seven')) {
+    if (compact === '20' || v === '20' || v.includes('twenty')) {
       setErr('');
       burst();
       playClip(CLIP.birthday);
       markOpen('bday');
     } else {
-      setErr('Wrong day. Hint: your birthday date.');
+      setErr('Wrong day. Hint: my birthday date. How dare you get it wrong?');
     }
   };
 
@@ -114,12 +114,12 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
               <p>Where did we first meet?</p>
               <div className="choice-row">
                 <button type="button" onClick={() => openMiss('mall')}>The mall</button>
-                <button type="button" onClick={() => openMiss('tiktok')}>TikTok</button>
+                <button type="button" onClick={() => openMiss('tiktok')}>instagram</button>
                 <button type="button" onClick={() => openMiss('bus')}>The bus</button>
               </div>
             </>
           ) : (
-            <p className="note">I’m still here. Different city, same me. Text me — even just “hru.”</p>
+            <p className="note">I’m still here. Different city, same me. Start taking me seriously if you dont want to change that. Love you tho.”</p>
           )}
         </article>
 
@@ -146,19 +146,19 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
               </button>
             </>
           ) : (
-            <p className="note">Send me the dumbest meme you have. I’ll send one back.</p>
+            <p className="note">If you ever pee your pants, imma do it too, so you dont feel alone. Thats how much i loved you<3</p>
           )}
         </article>
 
         <article className="parcel">
-          <h3>On your birthday</h3>
+          <h3>When is my birthday [Even Alziemer shouldnt make you forget it, so i am asking again just in case]</h3>
           {!opened.bday ? (
             <form onSubmit={submitBday} style={{ display: 'grid', gap: 8 }}>
-              <p>What day of the month is your birthday?</p>
+              <p>What day of the month is my birthday?</p>
               <input
                 value={bdayVal}
                 onChange={(e) => setBdayVal(e.target.value)}
-                placeholder="27"
+                placeholder="20"
                 inputMode="numeric"
                 style={{
                   border: '1px solid var(--line)',
