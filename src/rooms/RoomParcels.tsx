@@ -90,7 +90,7 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
       playClip(CLIP.birthday);
       markOpen('bday');
     } else {
-      setErr('Wrong day. Hint: my birthday date. How dare you get it wrong?');
+      setErr('Wrong day. Hint: my birthday date. How dare you get it wrong? Aisa lafa maarungi na');
     }
   };
 
