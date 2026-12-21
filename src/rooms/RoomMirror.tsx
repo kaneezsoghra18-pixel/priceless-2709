@@ -20,13 +20,13 @@ export default function RoomMirror({ onComplete }: Props) {
     e.preventDefault();
     if (clear) return;
     const v = compactText(value);
-    if (v.includes('salmane') || v.includes('salman')) {
+    if (v.includes('saman') || v.includes('saman')) {
       setClear(true);
       setReact('There you go.');
       setBad(false);
       burst();
       chime();
-      playClip(CLIP.salmane);
+      playClip(CLIP.saman);
       window.setTimeout(onComplete, 1800);
     } else {
       setReact('Wrong. Hint: starts with S.');
@@ -49,7 +49,7 @@ export default function RoomMirror({ onComplete }: Props) {
 
       <div className={`mirror ${clear ? 'clear' : ''}`}>
         <div className="fog" />
-        <div className="whisper">{clear ? 'Still here. — Salmane' : '????'}</div>
+        <div className="whisper">{clear ? 'Still here. — Saman' : '????'}</div>
       </div>
 
       {!clear && (
