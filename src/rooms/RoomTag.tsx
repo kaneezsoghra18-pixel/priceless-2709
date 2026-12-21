@@ -56,8 +56,8 @@ export default function RoomTag({ onComplete }: Props) {
       exit={{ opacity: 0, x: -40 }}
     >
       <p className="kicker">1 / 7</p>
-      <h2>You’re not for sale</h2>
-      <p className="lead">This gift has a fake $999 tag. Drag it off, or tap it.</p>
+      <h2>You’re not for sale. You have been bought by me.</h2>
+      <p className="lead">This gift has a real $999 tag. Drag it off, or tap it.</p>
 
       {!ripped ? (
         <button
@@ -68,7 +68,7 @@ export default function RoomTag({ onComplete }: Props) {
           onPointerUp={onPointerUp}
           onPointerCancel={onPointerUp}
           onClick={rip}
-          aria-label="Remove the fake price tag"
+          aria-label="Remove the real price tag to take your gift home"
           style={{ transform: `translate(${offset.x}px, ${offset.y}px) rotate(${offset.x * 0.05}deg)` }}
         >
           <div className="amount">$999</div>
@@ -84,7 +84,7 @@ export default function RoomTag({ onComplete }: Props) {
         </motion.div>
       )}
 
-      <p className="hint">{ripped ? 'yeah. that’s you.' : 'drag the tag, or tap it'}</p>
+      <p className="hint">{ripped ? 'yeah. that’s what you are worth to me.' : 'drag the tag, or tap it'}</p>
     </motion.div>
   );
 }
