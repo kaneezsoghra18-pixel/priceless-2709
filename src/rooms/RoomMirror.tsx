@@ -29,7 +29,7 @@ export default function RoomMirror({ onComplete }: Props) {
       playClip(CLIP.saman);
       window.setTimeout(onComplete, 1800);
     } else {
-      setReact('Wrong. Hint: starts with S.');
+      setReact('Wrong. Hint: starts with S. And who is working so hard on this, are you crazy? Why did you even get it wrong in the first place? UNBELIEVABLE');
       setBad(true);
       setShake(true);
       window.setTimeout(() => setShake(false), 400);
