@@ -146,7 +146,7 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
               </button>
             </>
           ) : (
-            <p className="note">If you ever pee your pants, imma do it too, so you dont feel alone. Thats how much i loved you<3</p>
+            <p className="note">If you ever pee your pants, imma do it too, so you dont feel alone. Thats how much i loved you.</p>
           )}
         </article>
 
