@@ -40,7 +40,7 @@ export default function RoomCalc({ onComplete }: Props) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0 }}
     >
-      <p className="kicker">3 / 7</p>
+      <p className="kicker">11 / 7</p>
       <h2>1 + 1 = ?</h2>
       <p className="lead">In our world, the answer isn’t 2. Bcs i am referring to number of personalities i got. Hope you love all of them</p>
 
