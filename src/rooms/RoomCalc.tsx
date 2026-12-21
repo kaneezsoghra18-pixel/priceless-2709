@@ -42,7 +42,7 @@ export default function RoomCalc({ onComplete }: Props) {
     >
       <p className="kicker">3 / 7</p>
       <h2>1 + 1 = ?</h2>
-      <p className="lead">In our world, the answer isn’t 2. Bcs i am referring to number of personalities i got and i got 10. Hope you love all of them</p>
+      <p className="lead">In our world, the answer isn’t 2. Bcs i am referring to number of personalities i got. Hope you love all of them</p>
 
       <div className="calc-shell">
         <div className="calc-screen">{screen}</div>
