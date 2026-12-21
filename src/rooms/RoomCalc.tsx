@@ -27,7 +27,7 @@ export default function RoomCalc({ onComplete }: Props) {
       return;
     }
     setScreen(`1 + 1 = ${n} ???`);
-    setReact(n === 2 ? 'Boring. Try again.' : 'Nope.');
+    setReact(n === 2 ? 'Excuse me what. Try again.' : 'Nope.');
     setBad(true);
     setShake(true);
     window.setTimeout(() => setShake(false), 400);
@@ -48,8 +48,8 @@ export default function RoomCalc({ onComplete }: Props) {
         <div className="calc-screen">{screen}</div>
         <div className="calc-keys">
           <button type="button" onClick={() => press(2)}>2</button>
-          <button type="button" className="accent" onClick={() => press(3)}>3</button>
-          <button type="button" onClick={() => press(11)}>11</button>
+          <button type="button" className="accent" onClick={() => press(11)}>3</button>
+          <button type="button" onClick={() => press(3)}>11</button>
         </div>
       </div>
       <p className={`react-line ${bad ? 'bad' : ''}`}>{react}</p>
