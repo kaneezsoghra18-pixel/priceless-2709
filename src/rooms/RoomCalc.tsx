@@ -40,7 +40,7 @@ export default function RoomCalc({ onComplete }: Props) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0 }}
     >
-      <p className="kicker">11 / 7</p>
+      <p className="kicker">3 / 7</p>
       <h2>1 + 1 = ?</h2>
       <p className="lead">In our world, the answer isn’t 2. Bcs i am referring to number of personalities i got. Hope you love all of them</p>
 
@@ -48,8 +48,8 @@ export default function RoomCalc({ onComplete }: Props) {
         <div className="calc-screen">{screen}</div>
         <div className="calc-keys">
           <button type="button" onClick={() => press(2)}>2</button>
-          <button type="button" className="accent" onClick={() => press(11)}>3</button>
-          <button type="button" onClick={() => press(3)}>11</button>
+          <button type="button" className="accent" onClick={() => press(11)}>11</button>
+          <button type="button" onClick={() => press(3)}>3</button>
         </div>
       </div>
       <p className={`react-line ${bad ? 'bad' : ''}`}>{react}</p>
