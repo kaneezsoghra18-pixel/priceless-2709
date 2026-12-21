@@ -82,7 +82,7 @@ export default function RoomCheckout({ onContinue, onRestart, onReplay, stage, o
             <span>TOTAL</span>
             <span>just you</span>
           </div>
-          <p className="receipt-foot">No money. No returns. I’m staying.We thugging</p>
+          <p className="receipt-foot">No money. No returns. I’m staying. We thugging. </p>
         </motion.div>
       ) : (
         <>
