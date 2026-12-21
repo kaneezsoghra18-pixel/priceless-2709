@@ -108,14 +108,14 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
 
       <div className="parcel-list">
         <article className="parcel">
-          <h3>When you miss me</h3>
+          <h3>Locate your home ministry</h3>
           {!opened.miss ? (
             <>
-              <p>Where did we first meet?</p>
+              <p>Where do you think it is?</p>
               <div className="choice-row">
-                <button type="button" onClick={() => openMiss('mall')}>The mall</button>
-                <button type="button" onClick={() => openMiss('instagram')}>instagram</button>
-                <button type="button" onClick={() => openMiss('bus')}>The bus</button>
+                <button type="button" onClick={() => openMiss('Delhi')}>Delhi</button>
+                <button type="button" onClick={() => openMiss('Kanpur')}>Kanpur</button>
+                <button type="button" onClick={() => openMiss('Bangalore')}>Bangalore</button>
               </div>
             </>
           ) : (
