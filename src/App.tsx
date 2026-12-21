@@ -226,8 +226,8 @@ export default function App() {
 
       <header className="shop-bar">
         <div className="brand-pill">
-          <strong>FOR FIRDAOUS</strong>
-          <span>from Salmane</span>
+          <strong>FOR FARISH</strong>
+          <span>from saman</span>
         </div>
         <div className="bar-actions">
           <div className="bags" aria-hidden>
