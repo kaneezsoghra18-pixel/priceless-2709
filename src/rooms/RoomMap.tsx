@@ -11,7 +11,7 @@ export default function RoomMap({ onComplete }: Props) {
   const boardRef = useRef<HTMLDivElement>(null);
   const [her, setHer] = useState({ x: 28, y: 42 });
   const [him] = useState({ x: 72, y: 58 });
-  const [react, setReact] = useState('Drag your pin closer to mine.');
+  const [react, setReact] = useState('Drag my pin closer to you.');
   const [done, setDone] = useState(false);
   const dragging = useRef(false);
   const doneRef = useRef(false);
