@@ -34,7 +34,7 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
 
   const openMiss = (choice: string) => {
     if (opened.miss) return;
-    if (choice === 'instagram') {
+    if (choice === 'Kanpur') {
       setErr('');
       burst();
       playClip(CLIP.missme);
@@ -146,7 +146,7 @@ export default function RoomParcels({ onComplete, opened, onOpenedChange }: Prop
               </button>
             </>
           ) : (
-            <p className="note">If you ever pee your pants, imma do it too, so you dont feel alone. Thats how much i loved you.</p>
+            <p className="note">If you ever pee your pants in public, imma do it too, so you dont feel alone. Thats how much i love you.</p>
           )}
         </article>
 
